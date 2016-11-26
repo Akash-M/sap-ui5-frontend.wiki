@@ -1,4 +1,4 @@
-Meeting notes : 21.11.2016
+**_MEETING NOTES : 21.11.2016_**
 
 ***
 

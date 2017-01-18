@@ -1,3 +1,5 @@
+URL - `"uri": "/AbapConnection/sap/opu/odata/SAP/ZWS16_T1_RENTAL_BIKE_ODATA_SRV/"`
+
 _**List of Bike Types <GET>**_
 `{
   "BikeTypes" : [

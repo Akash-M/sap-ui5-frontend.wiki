@@ -1,5 +1,5 @@
 _**List of Bike Types <GET>**_
-{
+`{
   "BikeTypes" : [
     {
       "title" : "DELUXE TOURING BIKE(BLACK)",
@@ -58,8 +58,7 @@ _**List of Bike Types <GET>**_
       "infoState" : "Warning"
     }
   ]
-}
-
+}`
 ***
 _**Issues for Report Problems <GET>**_
 {

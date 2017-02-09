@@ -242,3 +242,13 @@ _**List of station locations <GET>**_
 }
 
 ***
+
+Websocket:
+URL 
+wss://i67lp1.informatik.tu-muenchen.de:8000/sap/bc/apc/sap/zws16_t1_rental_bike_push_c_i?CUSTOMER_ID=999&BIKE_ID=888
+ws://i67lp1.informatik.tu-muenchen.de:8443/sap/bc/apc/sap/zws16_t1_rental_bike_push_c_i?CUSTOMER_ID=999&BIKE_ID=888
+
+Strucutre : 
+{
+
+}
